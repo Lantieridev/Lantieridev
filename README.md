@@ -13,9 +13,9 @@ Currently pursuing a **Degree in Programming** at [UTN FRC](https://www.frc.utn.
 
 ## 🌟 Flagship project
 
-### [pokemon-tcg-tpi](https://github.com/Lantieridev/pokemon-tcg-tpi) — real-time Pokémon TCG engine
+### [pokemon-tcg](https://github.com/Lantieridev/pokemon-tcg) — real-time Pokémon TCG engine
 
-My largest project to date. A Spring Boot + Angular Pokémon Trading Card Game engine built for a UTN FRC group TPI, with real-time multiplayer over **WebSockets (STOMP)**, concurrency control via `ReentrantLock`, and match-state persistence. Docker Compose for local orchestration, Cypress E2E on the frontend, and documentation written to be equally readable by humans and AI agents.
+My largest project to date. A Spring Boot + Angular Pokémon Trading Card Game engine that started as a UTN FRC group TPI, with real-time multiplayer over **WebSockets (STOMP)**, concurrency control via `ReentrantLock`, and match-state persistence. Docker Compose for local orchestration, Cypress E2E on the frontend, and documentation written to be equally readable by humans and AI agents.
 
 `Spring Boot` · `Angular` · `WebSockets/STOMP` · `Docker Compose` · `Cypress`
 
@@ -46,7 +46,8 @@ My largest project to date. A Spring Boot + Angular Pokémon Trading Card Game e
 | [**Ritual**](https://github.com/Lantieridev/Ritual) | Itinerary/expense management platform for concert tours | Next.js 16 · Supabase · TypeScript |
 | [**voidForum**](https://github.com/Lantieridev/voidForum) | Full-stack social platform with auth and real-time interaction | Spring Boot · React · MongoDB |
 | [**billingApplication**](https://github.com/Lantieridev/billingApplication) | Console billing system built around Clean Architecture and the Repository pattern | C# · .NET |
-| [**poker**](https://github.com/Lantieridev/poker) | Texas Hold'em engine — hand evaluation, betting rounds, bot AI | Java · JUnit5 · Mockito |
+| [**games**](https://github.com/Lantieridev/games) | 7 self-contained games (poker, escoba de 15, battleship, minesweeper, dominio and more) | Java · JavaScript · Maven · Vitest |
+| [**algorithms**](https://github.com/Lantieridev/algorithms) | Classic algorithms/DSA challenges, 100% coverage enforced in CI | Java |
 
 <br>
 
