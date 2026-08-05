@@ -48,6 +48,8 @@ My largest project to date. A Spring Boot + Angular Pokémon Trading Card Game e
 | [**billingApplication**](https://github.com/Lantieridev/billingApplication) | Console billing system built around Clean Architecture and the Repository pattern | C# · .NET |
 | [**games**](https://github.com/Lantieridev/games) | 7 self-contained games (poker, escoba de 15, battleship, minesweeper, dominio and more) | Java · JavaScript · Maven · Vitest |
 | [**algorithms**](https://github.com/Lantieridev/algorithms) | Classic algorithms/DSA challenges, 100% coverage enforced in CI | Java |
+| [**complejo-deportivo**](https://github.com/Lantieridev/complejo-deportivo) | Sports facility booking API with JWT auth, roles, and time-based pricing | ASP.NET Core 8 · EF Core |
+| [**recetario**](https://github.com/Lantieridev/recetario) | Social recipe app on a graph DB — collaborative recommendations and a B2B ingredient-sponsorship engine built on Cypher queries. Group project, UTN FRC | Express · Neo4j · React |
 
 <br>
 
