@@ -25,7 +25,7 @@ My largest project to date. A Spring Boot + Angular Pokémon Trading Card Game e
 
 An e-learning platform for universities: 13 microservices built by 12 teams (~120 people) under Scrum, with Java 21, Spring Boot, Kafka, PostgreSQL, Docker and Angular. I worked on two services, **Sandbox Runtime** (isolated execution of student code) and **Community** (course forums), plus the Angular frontend.
 
-The work was done from my university GitHub account, [**Lantieri-Martin**](https://github.com/Lantieri-Martin), in the organization's private repositories: **143** merged PRs in Sandbox, **44** in Community and **28** in the frontend, and 42 PRs reviewed in Sandbox.
+The work lives in the organization's private repositories, under my university GitHub account, [**Lantieri-Martin**](https://github.com/Lantieri-Martin): **143** merged PRs in Sandbox, **44** in Community and **28** in the frontend, plus 42 PRs reviewed in Sandbox. I keep private copies of my history in this account (`aulaquest-sandbox`, `aulaquest-community`), with the original commit dates and my authorship; they are private because the code is shared with the other teams.
 
 `Java 21` · `Spring Boot` · `Kafka` · `PostgreSQL` · `Docker` · `Angular`
 
