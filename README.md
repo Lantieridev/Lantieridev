@@ -2,7 +2,7 @@
 
 # Martin Lantieri
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=600&size=24&duration=3000&pause=1000&color=58a6ff&center=true&vCenter=true&width=700&lines=Computer+Science+Student+%40+UTN+FRC;Backend+%26+Full-Stack+Developer;Clean+Architecture+%2B+100%25+Test+Coverage)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=600&size=24&duration=3000&pause=1000&color=58a6ff&center=true&vCenter=true&width=700&lines=Computer+Science+Student+%40+UTN+FRC;Full-Stack+Developer;Clean+Architecture+%2B+100%25+Test+Coverage)
 
 I build backend systems and full-stack apps with an emphasis on clean architecture, real test coverage, and code that's actually maintainable — not just code that runs.
 Currently pursuing a **Degree in Programming** at [UTN FRC](https://www.frc.utn.edu.ar/), Argentina.
@@ -18,6 +18,16 @@ Currently pursuing a **Degree in Programming** at [UTN FRC](https://www.frc.utn.
 My largest project to date. A Spring Boot + Angular Pokémon Trading Card Game engine that started as a UTN FRC group TPI, with real-time multiplayer over **WebSockets (STOMP)**, concurrency control via `ReentrantLock`, and match-state persistence. Docker Compose for local orchestration, Cypress E2E on the frontend, and documentation written to be equally readable by humans and AI agents.
 
 `Spring Boot` · `Angular` · `WebSockets/STOMP` · `Docker Compose` · `Cypress`
+
+<br>
+
+## 🎓 University capstone — AulaQuest (2026)
+
+An e-learning platform for universities: 13 microservices built by 12 teams (~120 people) under Scrum, with Java 21, Spring Boot, Kafka, PostgreSQL, Docker and Angular. I worked on two services, **Sandbox Runtime** (isolated execution of student code) and **Community** (course forums), plus the Angular frontend.
+
+The work was done from my university GitHub account, [**Lantieri-Martin**](https://github.com/Lantieri-Martin), in the organization's private repositories: **143** merged PRs in Sandbox, **44** in Community and **28** in the frontend, and 42 PRs reviewed in Sandbox.
+
+`Java 21` · `Spring Boot` · `Kafka` · `PostgreSQL` · `Docker` · `Angular`
 
 <br>
 
@@ -62,5 +72,5 @@ My largest project to date. A Spring Boot + Angular Pokémon Trading Card Game e
 
 ## 📫 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-lantieri-2a590925a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-lantieri/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lantieridev@gmail.com)
