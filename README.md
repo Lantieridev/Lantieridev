@@ -47,6 +47,7 @@ The work lives in the organization's private repositories, under my university G
 <img src="https://skillicons.dev/icons?i=java,cs,ts,js,spring,angular,react,nextjs,dotnet,tailwind,mongodb,supabase,docker,git&theme=dark" />
 
 **Data:** MongoDB · Supabase (PostgreSQL) · Neo4j · SQL
+
 **Testing:** JUnit5 · Mockito · Cypress · Playwright · Vitest · pgTAP — coverage gates run in CI on every push, not just claimed in a README.
 
 <br>
