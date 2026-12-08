@@ -15,11 +15,11 @@ Advanced student of the **University Technician Degree in Programming** at [UTN 
 
 ## 🌟 Flagship project
 
-### [pokemon-tcg](https://github.com/Lantieridev/pokemon-tcg) — real-time Pokémon TCG engine
+### [Ritual](https://github.com/Lantieridev/Ritual) — your concert history, kept like ticket stubs · [**Live demo →**](https://ritual-red-xi.vercel.app)
 
-My largest project to date. A Spring Boot + Angular Pokémon Trading Card Game engine that started as a UTN FRC group TPI, with real-time multiplayer over **WebSockets (STOMP)**, concurrency control via `ReentrantLock`, and match-state persistence. Docker Compose for local orchestration, Cypress E2E on the frontend, and documentation written to be equally readable by humans and AI agents.
+A full-stack web app to log every show you go to: rate it, keep the photos, split the expenses with the people you went with (even offline, with an outbox that syncs later), and get a yearly Wrapped. Each show becomes a 3D ticket stub. Built solo end to end: Next.js App Router on Supabase, row-level security tested with pgTAP, an in-process GraphQL layer (Pothos + Yoga + DataLoader), a PWA, and a custom MCP server for catalog moderation. Architecture decisions are written down as ADRs.
 
-`Spring Boot` · `Angular` · `WebSockets/STOMP` · `Docker Compose` · `Cypress`
+`Next.js` · `TypeScript` · `Supabase (PostgreSQL + RLS)` · `GraphQL` · `pgTAP` · `Vitest` · `Playwright`
 
 <br>
 
@@ -47,7 +47,7 @@ The work lives in the organization's private repositories, under my university G
 <img src="https://skillicons.dev/icons?i=java,cs,ts,js,spring,angular,react,nextjs,dotnet,tailwind,mongodb,supabase,docker,git&theme=dark" />
 
 **Data:** MongoDB · Supabase (PostgreSQL) · Neo4j · SQL
-**Testing:** JUnit5 · Mockito · Cypress · Vitest — every personal repo targets real 100% line + branch coverage, enforced in CI, not just claimed in a README.
+**Testing:** JUnit5 · Mockito · Cypress · Playwright · Vitest · pgTAP — coverage gates run in CI on every push, not just claimed in a README.
 
 <br>
 
@@ -55,8 +55,9 @@ The work lives in the organization's private repositories, under my university G
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Ritual**](https://github.com/Lantieridev/Ritual) | Itinerary/expense management platform for concert tours | Next.js 16 · Supabase · TypeScript |
-| [**voidForum**](https://github.com/Lantieridev/voidForum) | Full-stack social platform with auth and real-time interaction | Spring Boot · React · MongoDB |
+| [**pokemon-tcg**](https://github.com/Lantieridev/pokemon-tcg) | Real-time Pokémon TCG engine: multiplayer over WebSockets (STOMP), concurrency control with `ReentrantLock`, persisted match state. Started as a UTN FRC group project | Spring Boot · Angular · Docker Compose · Cypress |
+| [**vigilia**](https://github.com/Lantieridev/vigilia) | A hi-fi deck screen for a spare phone: clock, now playing with synced lyrics, next reminder and live football mode | JavaScript · Python |
+| [**voidForum**](https://github.com/Lantieridev/voidForum) | Full-stack social platform with auth and real-time interaction | Spring Boot · Vanilla JS (Vite) · MongoDB |
 | [**billingApplication**](https://github.com/Lantieridev/billingApplication) | Console billing system built around Clean Architecture and the Repository pattern | C# · .NET |
 | [**games**](https://github.com/Lantieridev/games) | 7 self-contained games (poker, escoba de 15, battleship, minesweeper, dominio and more) | Java · JavaScript · Maven · Vitest |
 | [**algorithms**](https://github.com/Lantieridev/algorithms) | Classic algorithms/DSA challenges, 100% coverage enforced in CI | Java |
@@ -65,14 +66,8 @@ The work lives in the organization's private repositories, under my university G
 
 <br>
 
-## 📊 GitHub Activity
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Lantieridev&show_icons=true&theme=tokyonight&hide_border=true&title_color=58a6ff&icon_color=58a6ff" height="165" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Lantieridev&layout=compact&theme=tokyonight&hide_border=true&title_color=58a6ff" height="165" />
-
-<br>
-
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/martin-lantieri/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lantieridev@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/martin.lantieri/)
