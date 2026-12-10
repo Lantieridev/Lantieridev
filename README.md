@@ -2,7 +2,7 @@
 
 # Martin Lantieri
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Roboto+Mono&weight=600&size=24&duration=3000&pause=1000&color=58a6ff&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%7C+Java+%C2%B7+Spring+Boot+%C2%B7+Angular;Advanced+Student+%40+UTN+FRC;Open+to+work+-+C%C3%B3rdoba+or+remote)
+**Full-Stack Developer · Java · Spring Boot · Angular · Next.js**
 
 I build full-stack apps and microservices with an emphasis on clean architecture, real test coverage, and code that's actually maintainable — not just code that runs.
 
@@ -21,6 +21,12 @@ A full-stack web app to log every show you go to: rate it, keep the photos, spli
 
 `Next.js` · `TypeScript` · `Supabase (PostgreSQL + RLS)` · `GraphQL` · `pgTAP` · `Vitest` · `Playwright`
 
+<p align="center">
+  <a href="https://ritual-red-xi.vercel.app"><img src="assets/ritual-demo.gif" alt="Ritual demo: the home hero, an upcoming show marked as going, a past show with photos and its expenses, and the yearly Wrapped" width="720"></a>
+  <br>
+  <sub><a href="assets/ritual-demo.mp4">Watch the 31 s demo with voiceover (Spanish)</a> · Hero photo: Edgardo Andrés Kevorkian, CC BY-SA 2.0</sub>
+</p>
+
 <br>
 
 ## 🎓 University capstone — AulaQuest (2026)
@@ -37,7 +43,7 @@ The work lives in the organization's private repositories, under my university G
 
 - 🎓 Advanced student at **UTN FRC** (Tecnicatura en Programación).
 - ⚙️ Focus: Clean/Hexagonal Architecture, design patterns applied where they're actually earned, RESTful APIs, database design.
-- 🧪 Practice: TDD discipline, JaCoCo/Vitest coverage gates in CI, Cypress E2E for anything user-facing.
+- 🧪 Practice: TDD discipline, JaCoCo/Vitest coverage gates in CI, end-to-end tests (Playwright, Cypress) for anything user-facing.
 - 📚 Currently deepening: event-driven microservices (Kafka), concurrency testing, real-time systems (WebSockets).
 
 <br>
